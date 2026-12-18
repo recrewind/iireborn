@@ -7,8 +7,8 @@
 ---
 
 <p align="center">
-	<a href="https://github.com/recrewind/Iis.Stupid.Menu/releases"><img src="https://img.shields.io/github/v/release/recrewind/Iis.Stupid.Menu?label=version&style=for-the-badge"></a>
-	<a href="https://github.com/recrewind/Iis.Stupid.Menu/releases/latest"><img src="https://img.shields.io/github/downloads/recrewind/Iis.Stupid.Menu/latest/iis_Stupid_Menu.dll?style=for-the-badge"></a>
+	<a href="https://github.com/recrewind/iireborn/releases"><img src="https://img.shields.io/github/v/release/recrewind/iireborn?label=version&style=for-the-badge"></a>
+	<a href="https://github.com/recrewind/iireborn/releases/latest"><img src="https://img.shields.io/github/downloads/recrewind/iireborn/latest/iis_Stupid_Menu.dll?style=for-the-badge"></a>
 	<a href="https://discord.gg/questmods"><img src="https://img.shields.io/discord/1562515216535785636?label=discord&style=for-the-badge&color=blueviolet"></a>
 </p>
 
@@ -16,7 +16,7 @@
 
 # <img src="Resources/GitHub/cone-emoji.png" height=26px> ii's Stupid Menu  
 
-ii's Stupid Menu is a **feature-packed** mod menu for Gorilla Tag, built by me, [**iiDk**](https://github.com/recrewind). Whether you just want mods, are a developer, or anything inbetween, this menu has you covered. Designed to be **as useful as possible**, it includes a variety of features and options that let you customize your modding experience to your heart’s content.  
+ii's Stupid Menu is a **feature-packed** mod menu for Gorilla Tag, built by [**Nkhhi**](https://github.com/recrewind) and **king**. Whether you just want mods, are a developer, or are anything in between, this menu has you covered. Designed to be **as useful as possible**, it includes a variety of features and options to customize your modding experience to your heart’s content.  
 
 > Why settle for boring when you can have *stupidly* good?  
 
@@ -52,13 +52,13 @@ Let's bring back the collaboration of modding. No paywalls, no secrets, no malwa
 <details>
   <summary><b>💾 Installation</b></summary>
 	
-1. **Download** the latest release **[here](https://github.com/iiDk-the-actual/iis.Stupid.Menu/releases/latest)**
+1. **Download** the latest release **[here](https://github.com/recrewind/iireborn/releases/latest)**
 2. **Drag & Drop** `iis_Stupid_Menu.dll` into your plugins folder  
 3. **Launch** Gorilla Tag and enjoy!
 
 **🧱 From Source Code (for developers!)**
 
-1. Download the source code **[here](https://github.com/iiDk-the-actual/iis.Stupid.Menu/releases/latest)**
+1. Download the source code **[here](https://github.com/recrewind/iireborn/releases/latest)**
 2. Edit `Directory.Build.props` and update `<GamePath>` if your Gorilla Tag is in a custom spot
 3. Build the project with `Ctrl + Shift + B`<Br>
 ✅ The DLL will automatically go into your Gorilla Tag plugins folder
@@ -113,21 +113,6 @@ Need help or want to collaborate? Here are some of my sources of contact:
 
 </details>
 
-<details open>
-  <summary><b>💖 Support</b></summary>
-	
-If you wish to support me, here are some of the ways you can!
-
-| Platform   | Link | Address |
-|------------|------|---------|
-| Bitcoin    | [![BTC](https://img.shields.io/badge/Bitcoin-Donate-yellow?style=for-the-badge&logo=bitcoin)](bitcoin:bc1qtmrqtq4ag720tvux64ff3rjp632jy2d447p3nx) | [bc1qtmrqtq4ag720tvux64ff3rjp632jy2d447p3nx](bitcoin:bc1qtmrqtq4ag720tvux64ff3rjp632jy2d447p3nx) |
-| Ethereum   | [![ETH](https://img.shields.io/badge/Ethereum-Donate-blue?style=for-the-badge&logo=ethereum)](ethereum:0xa1A78771422F602d9Ded0E8373d5A3D77E146877) | [0xa1A78771422F602d9Ded0E8373d5A3D77E146877](ethereum:0xa1A78771422F602d9Ded0E8373d5A3D77E146877) |
-| Litecoin   | [![LTC](https://img.shields.io/badge/Litecoin-Donate-lightgrey?style=for-the-badge&logo=litecoin)](litecoin:LaoNB7KADaGGb5ik8RhEBhAFdhM9pu5se5) | [LaoNB7KADaGGb5ik8RhEBhAFdhM9pu5se5](litecoin:LaoNB7KADaGGb5ik8RhEBhAFdhM9pu5se5) |
-| XRP        | [![XRP](https://img.shields.io/badge/XRP-Donate-23292F?style=for-the-badge&logo=xrp)](xrp:rpLLN1Gse5zFnVxwQkMvh6jvKKtPrAjvLV) | [rpLLN1Gse5zFnVxwQkMvh6jvKKtPrAjvLV](xrp:rpLLN1Gse5zFnVxwQkMvh6jvKKtPrAjvLV) |
-| Patreon    | [![Patreon](https://img.shields.io/badge/Patreon-iiDk-orange?style=for-the-badge&logo=patreon)](https://www.patreon.com/iiDk) | [iiDk](https://www.patreon.com/iiDk) |
-| CashApp    | [![CashApp](https://img.shields.io/badge/CashApp-$iiWasHere-green?style=for-the-badge&logo=cashapp)](https://cash.app/$iiWasHere) | [$iiWasHere](https://cash.app/$iiWasHere) |
-
-</details>
 
 > [!NOTE] 
 > This product is not affiliated with Gorilla Tag or Another Axiom LLC and is not endorsed or otherwise sponsored by Another Axiom LLC. Portions of the materials contained herein are property of Another Axiom LLC. © 2026 Another Axiom LLC.<br>
